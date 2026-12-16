@@ -1,0 +1,7 @@
+design,version,parameter,value_mm,x_mm,y_mm,z_mm,volume_mm3,expected_mm3,step_checks,triangles,build_ms,export_all_ms
+spacer,original,bore_diameter,8,20,20,6,1583.362697,1583.362697,6,1008,59,120
+spacer,edited,bore_diameter,9,20,20,6,1503.252085,1503.252085,6,1008,49,82
+tray,original,inner_length,80,84,54,28,27008.000000,27008.000000,13,28,42,40
+tray,edited,inner_length,90,94,54,28,29628.000000,29628.000000,13,28,58,53
+plate,original,hole_spacing,40,60,30,4,7042.920367,7042.920367,5,1028,40,80
+plate,edited,hole_spacing,44,60,30,4,7042.920367,7042.920367,5,1028,47,72

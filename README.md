@@ -1,5 +1,11 @@
 # CadForPrint geometry benchmarks
 
+## AI CAD experiments
+
+The [AI CAD dataset](ai-cad/) includes the measurements, 30 English prompts and original and edited reference shapes. Read the [three-part parameter study](https://cadforprint.com/benchmarks/ai-cad-parameter-edits) and the [30-part benchmark](https://cadforprint.com/benchmarks/ai-cad-30-parts) for the test methods and failures.
+
+## STL and STEP export comparison
+
 We compared ten default [functional part designs](https://cadforprint.com/templates) on December 16, 2026. [Download the results](results.csv). Each design was built once with its default parameters. We exported both a binary STL mesh and a STEP solid from that same parametric shape.
 
 ## What we observed
