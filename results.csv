@@ -1,0 +1,11 @@
+template,triangles,step_faces,stl_bytes,step_bytes,stl_occ_ms,step_occ_ms,build_ms,export_all_ms
+electronics-enclosure-generator,3068,27,153484,80528,90.968,36.588,235,188
+under-desk-cable-clip-generator,1076,20,53884,66394,24.825,16.125,174,60
+mounting-bracket-generator,1052,14,52684,46435,62.699,12.746,157,46
+custom-hook-generator,536,11,26884,35258,29.462,9.716,118,40
+wall-mount-holder-generator,1052,14,52684,47986,24.221,31.054,108,50
+divider-box-generator,60,21,3084,61422,1.611,14.502,81,36
+pipe-clamp-generator,1564,18,78284,61829,44.179,38.464,196,54
+spacer-washer-generator,1512,6,75684,14680,44.059,4.987,31,46
+desk-nameplate-generator,40,13,2084,41271,0.92,18.412,104,29
+custom-funnel-generator,3276,6,163884,15835,98.553,16.089,92,84
