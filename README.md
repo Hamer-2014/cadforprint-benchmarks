@@ -4,6 +4,13 @@
 
 The [AI CAD dataset](ai-cad/) includes the measurements, 30 English prompts and original and edited reference shapes. Read the [three-part parameter study](https://cadforprint.com/benchmarks/ai-cad-parameter-edits) and the [30-part benchmark](https://cadforprint.com/benchmarks/ai-cad-30-parts) for the test methods and failures.
 
+| Follow-up | Read the study | Download the data |
+|---|---|---|
+| Round 3 | [Guided vs. shorter prompts](https://cadforprint.com/benchmarks/ai-cad-prompt-comparison) | [Method](ai-cad/round-3/) · [CSV](ai-cad/round-3/ai-cad-prompt-comparison.csv) · [Prompt pairs and references](ai-cad/round-3/ai-cad-prompt-comparison.json) |
+| Round 4 | [Same prompts, revised generation rules](https://cadforprint.com/benchmarks/ai-cad-edit-retest) | [Method](ai-cad/round-4/) · [CSV](ai-cad/round-4/ai-cad-edit-retest.csv) · [Prompts and references](ai-cad/round-4/ai-cad-edit-retest.json) |
+
+Both rounds use the same 30 designs. Match rows by case ID when comparing the results.
+
 ## STL and STEP export comparison
 
 We compared ten default [functional part designs](https://cadforprint.com/templates) on December 16, 2026. [Download the results](results.csv). Each design was built once with its default parameters. We exported both a binary STL mesh and a STEP solid from that same parametric shape.
