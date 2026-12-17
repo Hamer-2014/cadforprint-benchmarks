@@ -1,15 +1,15 @@
 # CadForPrint geometry benchmarks
 
+Public datasets and reproducible CAD measurements published by [CadForPrint](https://cadforprint.com) (browser-based parametric CAD and free local 3D printing mesh tools).
+
 ## AI CAD experiments
 
-The [AI CAD dataset](ai-cad/) includes the measurements, 30 English prompts and original and edited reference shapes. Read the [three-part parameter study](https://cadforprint.com/benchmarks/ai-cad-parameter-edits) and the [30-part benchmark](https://cadforprint.com/benchmarks/ai-cad-30-parts) for the test methods and failures.
+The [AI CAD dataset](ai-cad/) includes English prompts, independent reference shapes, and per-part measurements across four study rounds:
 
-| Follow-up | Read the study | Download the data |
-|---|---|---|
-| Round 3 | [Guided vs. shorter prompts](https://cadforprint.com/benchmarks/ai-cad-prompt-comparison) | [Method](ai-cad/round-3/) · [CSV](ai-cad/round-3/ai-cad-prompt-comparison.csv) · [Prompt pairs and references](ai-cad/round-3/ai-cad-prompt-comparison.json) |
-| Round 4 | [Same prompts, revised generation rules](https://cadforprint.com/benchmarks/ai-cad-edit-retest) | [Method](ai-cad/round-4/) · [CSV](ai-cad/round-4/ai-cad-edit-retest.csv) · [Prompts and references](ai-cad/round-4/ai-cad-edit-retest.json) |
-
-Both rounds use the same 30 designs. Match rows by case ID when comparing the results.
+- [Three-part parameter edit study](https://cadforprint.com/benchmarks/ai-cad-parameter-edits) (`ai-cad/ai-cad-parameter-edits.csv`)
+- [30-part text-to-CAD benchmark](https://cadforprint.com/benchmarks/ai-cad-30-parts) (`ai-cad/ai-cad-30-parts.csv`, `ai-cad/ai-cad-30-parts.json`)
+- [Paired prompt specificity comparison](https://cadforprint.com/benchmarks/ai-cad-prompt-comparison) (`ai-cad/round-3/`)
+- [Parameter edit retest under stricter rules](https://cadforprint.com/benchmarks/ai-cad-edit-retest) (`ai-cad/round-4/`)
 
 ## STL and STEP export comparison
 
@@ -33,7 +33,8 @@ The rendering container used build123d 0.9.1 and cadquery-ocp 7.8.1.1.post1. The
 
 build_ms covers construction and shape validation. export_all_ms includes GLB, STL, STEP and 3MF. Timings exclude network transfers. This is a controlled export comparison. It does not evaluate automated recovery of a CAD solid from an arbitrary STL, AI generation or physical print quality.
 
-## Further checks
+## Further checks & free local tools
 
 - [Compare the same enclosure in 3MF and STL](https://cadforprint.com/guides/3mf-vs-stl) using the downloadable file pair.
 - [Reproduce seven STL repair cases](https://cadforprint.com/benchmarks/stl-repair) including unresolved boundaries.
+- [Free local browser tools](https://cadforprint.com/tools/stl-repair): [STL Repair](https://cadforprint.com/tools/stl-repair), [STL Splitter](https://cadforprint.com/tools/stl-splitter), [3MF Viewer](https://cadforprint.com/tools/3mf-viewer), [Gridfinity Bin Generator](https://cadforprint.com/tools/gridfinity-generator), and [STL to STEP analyzer](https://cadforprint.com/stl-to-step).
